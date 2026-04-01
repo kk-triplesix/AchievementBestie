@@ -1,0 +1,27 @@
+{
+  "Author": "kk-triplesix",
+  "Name": "AchievementBestie",
+  "InternalName": "AchievementBestie",
+  "Description": "Smart achievement tracker with prerequisites and guides.\n\n- Browse all achievements with category filters and search\n- See completion progress and unlock requirements\n- Prerequisite chains and step-by-step guides\n- Track favorites with custom lists\n- Progress bars per category and expansion\n- Near-completion highlights (achievements close to done)\n- Title and reward previews\n- Customizable overlay for active tracking\n- Multi-language (EN/DE/FR/JP)\n\nCommands:\n/achieve - Toggle main window\n/achieve search <name> - Search achievement\n/achieve stats - Show statistics",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "TestingDalamudApiLevel": 14,
+  "Tags": [
+    "achievement",
+    "tracker",
+    "guide",
+    "title",
+    "progress",
+    "completion"
+  ],
+  "CategoryTags": [
+    "other"
+  ],
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IsTestingExclusive": false,
+  "Punchline": "Track every achievement — see what you're close to, plan your next title.",
+  "AcceptsFeedback": true
+}
